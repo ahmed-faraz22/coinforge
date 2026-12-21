@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>coinforge</title>
+    <link rel="icon" href="./assets/images/piggy.svg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="./assets/styles/main.css">
+</head>
+
+<body>
+
+    <!-- header section start -->
+    <header>
+        <div class="container">
+            <div class="inner">
+                <div class="logo">
+                    <a href="#ui">
+                        <img src="./assets/images/logo.svg" alt="coinforge">
+                    </a>
+                </div>
+                <div class="menu">
+                    <ul>
+                        <li><a href="#ui">UI</a></li>
+                        <li><a href="#ux">UX</a></li>
+                        <li><a href="#3d">3D</a></li>
+                        <li><a href="#branding">Branding</a></li>
+                    </ul>
+                </div>
+                <div class="header-cta">
+                    <a href="#" class="btn btn-secondary">Login</a>
+                    <a href="#" class="btn btn-primary">Register</a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- header section end -->
+
+    <!-- hero section start -->
+    <section class="hero" id="ui">
+        <div class="container">
+            <div class="inner">
+                <div class="hero-media">
+                    <button type="button" class="play-btn" aria-label="Play music" aria-pressed="false" data-hero-action="play-toggle">
+                        <i class="fa-solid fa-play"></i>
+                    </button>
+                    <div class="capture">
+                        <img src="./assets/images/capture.svg" alt="capture icon">
+                    </div>
+                    <div class="pagination" data-hero-pagination>
+                        <button type="button" class="current is-active" aria-label="Page 1"></button>
+                        <button type="button" class="current" aria-label="Page 2"></button>
+                        <button type="button" class="current" aria-label="Page 3"></button>
+                    </div>
+                </div>
+                <div class="hero-content">
+                    <div class="hero-content-controll-bar">
+                        <div class="controll-img">
+                            <img src="./assets/images/pngimg.svg" alt="controll icon">
+                        </div>
+                        <div class="controll-time" aria-live="polite">
+                            <span data-hero-time>9:26</span>
+                            <span data-hero-meridiem>PM</span>
+                        </div>
+                        <div class="controll-wifi">
+                            <button type="button" class="wifi-img" aria-label="Wi-Fi" aria-pressed="true" data-hero-action="wifi-toggle">
+                                <img src="./assets/images/wifi.svg" alt="">
+                            </button>
+                            <button type="button" class="battery" aria-label="Battery" aria-pressed="true" data-hero-action="battery-toggle">
+                                <div class="battery-percentage"></div>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="hero-content-inner">
+                        <div class="description">
+                            <h2>Super Smash Bros</h2>
+                            <p>Ultimate</p>
+                        </div>
+                        <div class="content-img">
+                            <img src="./assets/images/dino.svg" alt="dino image" data-hero-dino>
+                        </div>
+                        <button type="button" class="slide-cta is-face-a" data-hero-action="start" aria-label="Start Super Smash Bros Ultimate">
+                            <span data-active-face>A</span>
+                            <h4 data-active-face-label>Start</h4>
+                        </button>
+                    </div>
+                    <div class="hero-content-status">
+                        <button type="button" class="status-item is-active" data-hero-action="status" aria-pressed="true">
+                            <h4>Friends <span>online</span></h4>
+                            <div class="friend-list">
+                                <div class="friend-img">
+                                    <img src="./assets/images/friends.svg" alt="friend image">
+                                </div>
+                                <div class="friend-img">
+                                    <img src="./assets/images/friends2.svg" alt="friend image">
+                                </div>
+
+                                <div class="list-count">
+                                    <span>+13</span>
+                                </div>
+                            </div>
+                        </button>
+                        <button type="button" class="status-item" data-hero-action="status" aria-pressed="false">
+                            <div class="item-description">
+                                <span>Unlocked</span>
+                                <h4>CoinMaster</h4>
+                            </div>
+                            <div class="item-img">
+                                <img src="./assets/images/coins.svg" alt="unlocked icon">
+                            </div>
+                        </button>
+                    </div>
+                    <div class="hero-content-menu-bar">
+                        <div class="menu-icons" data-hero-menu>
+                            <button type="button" class="menu-icon is-active" aria-label="Shop" aria-pressed="true" data-menu="shop">
+                                <i class="fa-solid fa-bag-shopping"></i>
+                            </button>
+                            <button type="button" class="menu-icon" aria-label="Messages" aria-pressed="false" data-menu="messages">
+                                <i class="fa-regular fa-message"></i>
+                            </button>
+                            <button type="button" class="menu-icon" aria-label="Album" aria-pressed="false" data-menu="album">
+                                <i class="fa-regular fa-file-image"></i>
+                            </button>
+                            <button type="button" class="menu-icon" aria-label="Games" aria-pressed="false" data-menu="gamespad">
+                                <i class="fa-solid fa-gamepad"></i>
+                            </button>
+                        </div>
+                        <div class="menu-cta">
+                            <div class="settings-wrap">
+                                <button type="button" class="menu-btn" aria-label="Volume settings" aria-expanded="false" aria-controls="hero-volume-popover" data-hero-action="settings">
+                                    <img src="./assets/images/menu-btn.svg" alt="">
+                                </button>
+                                <div class="volume-popover" id="hero-volume-popover" hidden>
+                                    <div class="volume-popover-head">
+                                        <i class="fa-solid fa-volume-high" aria-hidden="true"></i>
+                                        <span>Volume</span>
+                                        <strong data-volume-value>45%</strong>
+                                    </div>
+                                    <input
+                                        type="range"
+                                        class="volume-slider"
+                                        min="0"
+                                        max="100"
+                                        value="45"
+                                        step="1"
+                                        aria-label="Track volume"
+                                        data-volume-slider
+                                    >
+                                </div>
+                            </div>
+                            <button type="button" class="menu-btn" aria-label="Power" aria-pressed="false" data-hero-action="power">
+                                <i class="fa-solid fa-power-off"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-controller">
+                    <button type="button" class="hero-controller-menu-bar" aria-label="Home menu" data-hero-action="home">
+                        <img src="./assets/images/menubar.svg" alt="">
+                    </button>
+
+                    <div class="hero-controller-media">
+                        <div class="media-tags" data-hero-face-buttons>
+                            <button type="button" data-face="A" aria-label="Button A">A</button>
+                            <div class="vertical-tags">
+                                <button type="button" data-face="B" aria-label="Button B">B</button>
+                                <button type="button" data-face="X" aria-label="Button X">X</button>
+                            </div>
+                            <button type="button" data-face="Y" aria-label="Button Y">Y</button>
+                        </div>
+                    </div>
+
+                    <div class="pagination" data-hero-pagination>
+                        <button type="button" class="current is-active" aria-label="Controller page 1"></button>
+                        <button type="button" class="current" aria-label="Controller page 2"></button>
+                        <button type="button" class="current" aria-label="Controller page 3"></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- hero section end -->
+
+    <!-- favaroute section start -->
+    <section class="favaroute" id="ux">
+        <div class="container">
+            <div class="inner">
+                <div class="favaroute-content">
+                    <div class="favaroute-description">
+                        <h3>Idea</h3>
+                        <h2>Reimagine
+                            My Favorite
+                            Device</h2>
+                        <p>based on my experience & imagination</p>
+                    </div>
+                    <div class="favaroute-image">
+                        <img src="./assets/images/plant.svg" alt="plant image">
+                    </div>
+                </div>
+                <div class="favaroute-wrapper">
+                    <div class="favaroute-media">
+                        <button type="button" class="play-btn" aria-label="Minus" data-fav-action="minus">
+                            <i class="fa-solid fa-minus"></i>
+                        </button>
+                        <div class="capture">
+                            <img src="./assets/images/capture.svg" alt="capture icon">
+                        </div>
+                        <div class="pagination" data-fav-pagination>
+                            <button type="button" class="current is-active" aria-label="Page 1"></button>
+                            <button type="button" class="current" aria-label="Page 2"></button>
+                            <button type="button" class="current" aria-label="Page 3"></button>
+                        </div>
+                    </div>
+                    <div class="favaroute-content">
+                        <div class="favaroute-content-controll-bar">
+                            <div class="favaroute-content-controll-bar-top">
+                                <div class="controll-img">
+                                    <img src="./assets/images/face.svg" alt="controll icon">
+                                </div>
+                                <div class="controll-time" aria-live="polite">
+                                    <span data-fav-time>9:26</span>
+                                    <span data-fav-meridiem>PM</span>
+                                </div>
+                            </div>
+                            <div class="controll-wifi">
+                                <button type="button" class="wifi-img" aria-label="Wi-Fi" aria-pressed="true" data-fav-action="wifi-toggle">
+                                    <img src="./assets/images/wifi.svg" alt="">
+                                </button>
+                                <button type="button" class="battery" aria-label="Battery" aria-pressed="true" data-fav-action="battery-toggle">
+                                    <div class="battery-percentage"></div>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="favaroute-content-inner">
+                            <div class="description">
+                                <h2 data-fav-prompt><span>Press</span> the same button three times</h2>
+                            </div>
+                            <div class="slide-cta">
+                                <span data-fav-active-face>A</span>
+                                <div class="cta-wrapper" data-fav-progress aria-label="Progress 0 of 3">
+                                    <svg class="progress-star" width="65" height="64" viewBox="0 0 65 64" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                        <path
+                                            d="M23.288 58.712C22.304 61.664 20.3906 63.14 17.548 63.14C15.3613 63.14 13.284 62.32 11.316 60.6799C9.45728 58.9306 8.52795 56.9626 8.52795 54.776C8.52795 53.0266 9.34795 51.3866 10.988 49.8559L28.7 33.456L28.536 32.8L6.39595 33.2919C4.20928 33.4013 2.56928 32.8546 1.47595 31.6519C0.49195 30.34 -4.95017e-05 28.7546 -4.95017e-05 26.8959C-4.95017e-05 24.4906 0.655951 22.3039 1.96795 20.3359C3.38928 18.3679 5.13862 17.3839 7.21595 17.3839C8.41862 17.3839 9.62128 17.7666 10.824 18.5319L29.356 29.684L30.012 29.1919L24.108 8.85595C23.78 7.98128 23.616 7.16128 23.616 6.39595C23.616 4.42795 24.436 2.89728 26.076 1.80395C27.716 0.60128 29.684 -5.57899e-05 31.98 -5.57899e-05C34.276 -5.57899e-05 36.244 0.60128 37.884 1.80395C39.524 2.89728 40.344 4.48262 40.344 6.55995C40.344 7.54395 40.2346 8.30928 40.016 8.85595L34.112 29.1919L34.604 29.684L53.3 18.368C54.3933 17.6026 55.5413 17.2199 56.744 17.2199C58.8213 17.2199 60.5706 18.2586 61.992 20.3359C63.5226 22.3039 64.288 24.4906 64.288 26.8959C64.288 28.7546 63.7413 30.2853 62.648 31.4879C61.5546 32.6906 59.9146 33.2373 57.728 33.1279L35.26 32.6359L35.096 33.2919L53.3 49.8559C54.94 51.168 55.76 52.808 55.76 54.776C55.76 56.8533 54.776 58.7666 52.808 60.516C50.9493 62.2653 48.872 63.14 46.576 63.14C43.7333 63.14 41.7653 61.6093 40.672 58.5479L32.472 35.916H31.652L23.288 58.712Z"
+                                            fill="currentColor" />
+                                    </svg>
+
+                                    <svg class="progress-star" width="65" height="64" viewBox="0 0 65 64" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                        <path
+                                            d="M23.288 58.712C22.304 61.664 20.3906 63.14 17.548 63.14C15.3613 63.14 13.284 62.32 11.316 60.6799C9.45728 58.9306 8.52795 56.9626 8.52795 54.776C8.52795 53.0266 9.34795 51.3866 10.988 49.8559L28.7 33.456L28.536 32.8L6.39595 33.2919C4.20928 33.4013 2.56928 32.8546 1.47595 31.6519C0.49195 30.34 -4.95017e-05 28.7546 -4.95017e-05 26.8959C-4.95017e-05 24.4906 0.655951 22.3039 1.96795 20.3359C3.38928 18.3679 5.13862 17.3839 7.21595 17.3839C8.41862 17.3839 9.62128 17.7666 10.824 18.5319L29.356 29.684L30.012 29.1919L24.108 8.85595C23.78 7.98128 23.616 7.16128 23.616 6.39595C23.616 4.42795 24.436 2.89728 26.076 1.80395C27.716 0.60128 29.684 -5.57899e-05 31.98 -5.57899e-05C34.276 -5.57899e-05 36.244 0.60128 37.884 1.80395C39.524 2.89728 40.344 4.48262 40.344 6.55995C40.344 7.54395 40.2346 8.30928 40.016 8.85595L34.112 29.1919L34.604 29.684L53.3 18.368C54.3933 17.6026 55.5413 17.2199 56.744 17.2199C58.8213 17.2199 60.5706 18.2586 61.992 20.3359C63.5226 22.3039 64.288 24.4906 64.288 26.8959C64.288 28.7546 63.7413 30.2853 62.648 31.4879C61.5546 32.6906 59.9146 33.2373 57.728 33.1279L35.26 32.6359L35.096 33.2919L53.3 49.8559C54.94 51.168 55.76 52.808 55.76 54.776C55.76 56.8533 54.776 58.7666 52.808 60.516C50.9493 62.2653 48.872 63.14 46.576 63.14C43.7333 63.14 41.7653 61.6093 40.672 58.5479L32.472 35.916H31.652L23.288 58.712Z"
+                                            fill="currentColor" />
+                                    </svg>
+
+                                    <svg class="progress-star" width="65" height="64" viewBox="0 0 65 64" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                        <path
+                                            d="M23.288 58.712C22.304 61.664 20.3906 63.14 17.548 63.14C15.3613 63.14 13.284 62.32 11.316 60.6799C9.45728 58.9306 8.52795 56.9626 8.52795 54.776C8.52795 53.0266 9.34795 51.3866 10.988 49.8559L28.7 33.456L28.536 32.8L6.39595 33.2919C4.20928 33.4013 2.56928 32.8546 1.47595 31.6519C0.49195 30.34 -4.95017e-05 28.7546 -4.95017e-05 26.8959C-4.95017e-05 24.4906 0.655951 22.3039 1.96795 20.3359C3.38928 18.3679 5.13862 17.3839 7.21595 17.3839C8.41862 17.3839 9.62128 17.7666 10.824 18.5319L29.356 29.684L30.012 29.1919L24.108 8.85595C23.78 7.98128 23.616 7.16128 23.616 6.39595C23.616 4.42795 24.436 2.89728 26.076 1.80395C27.716 0.60128 29.684 -5.57899e-05 31.98 -5.57899e-05C34.276 -5.57899e-05 36.244 0.60128 37.884 1.80395C39.524 2.89728 40.344 4.48262 40.344 6.55995C40.344 7.54395 40.2346 8.30928 40.016 8.85595L34.112 29.1919L34.604 29.684L53.3 18.368C54.3933 17.6026 55.5413 17.2199 56.744 17.2199C58.8213 17.2199 60.5706 18.2586 61.992 20.3359C63.5226 22.3039 64.288 24.4906 64.288 26.8959C64.288 28.7546 63.7413 30.2853 62.648 31.4879C61.5546 32.6906 59.9146 33.2373 57.728 33.1279L35.26 32.6359L35.096 33.2919L53.3 49.8559C54.94 51.168 55.76 52.808 55.76 54.776C55.76 56.8533 54.776 58.7666 52.808 60.516C50.9493 62.2653 48.872 63.14 46.576 63.14C43.7333 63.14 41.7653 61.6093 40.672 58.5479L32.472 35.916H31.652L23.288 58.712Z"
+                                            fill="currentColor" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="favaroute-content-status">
+                            <button type="button" class="favaroute-content-status-item is-active" data-fav-action="status" aria-pressed="true">
+                                <h5>News</h5>
+                                <div class="description">
+                                    <h4>Parental <span>Controls</span></h4>
+                                    <p>Nintendo switch</p>
+                                </div>
+                            </button>
+                            <button type="button" class="favaroute-content-status-item" data-fav-action="status" aria-pressed="false">
+                                <div class="item-img">
+                                    <img src="./assets/images/mario.svg" alt="unlocked icon">
+                                </div>
+                            </button>
+                        </div>
+
+                    </div>
+
+                    <div class="favaroute-controller">
+                        <button type="button" class="favaroute-controller-menu-bar" aria-label="Plus" data-fav-action="plus">
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+
+                        <div class="favaroute-controller-media">
+                            <div class="media-tags" data-fav-face-buttons>
+                                <button type="button" data-face="A" aria-label="Button A">A</button>
+                                <div class="vertical-tags">
+                                    <button type="button" data-face="B" aria-label="Button B">B</button>
+                                    <button type="button" data-face="C" aria-label="Button C">C</button>
+                                </div>
+                                <button type="button" data-face="D" aria-label="Button D">D</button>
+                            </div>
+                        </div>
+
+                        <div class="pagination" data-fav-pagination>
+                            <button type="button" class="current is-active" aria-label="Controller page 1"></button>
+                            <button type="button" class="current" aria-label="Controller page 2"></button>
+                            <button type="button" class="current" aria-label="Controller page 3"></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- favaroute section end -->
+
+    <!-- branding section start -->
+    <section class="branding" id="branding">
+        <div class="container">
+            <div class="inner">
+                <h2>Branding</h2>
+                <h4>logo + round shape + Nintendo characters <span>& brand mask</span></h4>
+                <div class="brands-wrapper">
+                    <div class="brand-items">
+                        <div class="item"></div>
+                        <div class="item">
+                            <img src="./assets/images/dinosmall.svg" alt="brand image">
+                        </div>
+                        <div class="item">
+                            <img src="./assets/images/piggy.svg" alt="brand image">
+                        </div>
+                        <div class="item">
+                            <h4>Nintendo</h4>
+                        </div>
+                        <div class="item"></div>
+                        <div class="item"></div>
+                        <div class="item">
+                            <img src="./assets/images/spam.svg" alt="brand image">
+                        </div>
+                        <div class="item"></div>
+                        <div class="item">
+                            <h4>
+                                $1200
+                            </h4>
+                        </div>
+                        <div class="item">
+                            <img src="./assets/images/gold.svg" alt="brand image">
+                            <h4>
+                                Gold Coin <sup>TM</sup>
+                            </h4>
+                        </div>
+                    </div>
+                    <div class="brand-footer">
+                        <span>S</span>
+                        <span>W</span>
+                        <span>I</span>
+                        <span>T</span>
+                        <span>C</span>
+                        <span>H</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- branding section end -->
+
+    <!-- black section start  -->
+    <section class="black" id="3d">
+        <div class="container">
+            <div class="inner">
+                <h2>Black <sub>TM</sub></h2>
+                <div class="black-image">
+                    <img src="./assets/images/black.png" alt="blank image">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- black section end  -->
+
+    <!-- joy-coins section start  -->
+    <section class="joy-coins">
+        <div class="container">
+            <div class="inner">
+                <h2 aria-label="Joy Coins"><span class="joy-word"><span class="joy-char">J</span><span class="joy-char">o</span><span class="joy-char">y</span></span> <span class="joy-word"><span class="joy-char">C</span><span class="joy-char joy-o">o</span><span class="joy-char">i</span><span class="joy-char">n</span><span class="joy-char">s</span></span></h2>
+                <p>that recognise who’s keeping them in hands</p>
+            </div>
+        </div>
+    </section>
+    <!-- joy-coins section end  -->
+
+    <!-- pokemon section start  -->
+    <section class="pokemon">
+        <div class="container">
+            <div class="inner">
+                <div class="pokemon-menu-bar">
+                    <div class="menu-bar-top">
+                        <div class="menu-bar-top-item">
+                            <i class="fa-solid fa-bars"></i>
+                        </div>
+                        <div class="menu-bar-top-item">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+                    </div>
+                    <div class="menu-bar-bottom">
+                        <div class="menu-bar-bottom-item">
+                            <img src="./assets/images/nick.svg" alt="nick icon">
+                            <p>Nick</p>
+                        </div>
+                        <div class="menu-bar-bottom-item">
+                            <img src="./assets/images/menu-coin.svg" alt="coin icon">
+                            <P>760</P>
+                        </div>
+                    </div>
+                </div>
+                <div class="pokemon-content">
+                    <div class="pokemon-content-top">
+                        <div class="content-wrapper">
+                            <div class="description">
+                                <h2>Sonic & Tails</h2>
+                                <p>Game of the week</p>
+                            </div>
+                            <div class="pagination">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                        </div>
+                        <div class="image-wrapper">
+                            <img src="./assets/images/fox-bottom.svg" alt="fox image">
+                        </div>
+                    </div>
+                    <div class="pokemon-content-bottom">
+                        <div class="card">
+                            <div class="card-head">
+                                <div class="profile">
+                                    <h3>Pokemon</h3>
+                                    <p>Sword & Shield</p>
+                                </div>
+                                <div class="profile-img">
+                                    <img src="./assets/images/profile-img.svg" alt="profile image">
+                                </div>
+                            </div>
+                            <div class="card-footer">
+                                <div class="card-cta">
+                                    <a href="#">More</a>
+                                </div>
+                                <div class="card-price">
+                                    <span>$</span>99
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-head">
+                                <div class="profile">
+                                    <h3>Pokemon</h3>
+                                    <p>Sword & Shield</p>
+                                </div>
+                                <div class="profile-img">
+                                    <img src="./assets/images/card-2.svg" alt="profile image">
+                                </div>
+                            </div>
+                            <div class="card-footer">
+                                <div class="card-cta">
+                                    <a href="#">More</a>
+                                </div>
+                                <div class="card-price">
+                                    <span>$</span>99
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- pokemon section end  -->
+
+    <!-- coin-volume section start  -->
+    <section class="coin-volume">
+        <div class="container">
+            <div class="inner">
+                <div class="coin-volume-head">
+                    <div class="volume-cta">
+                        <a href="#"><span>B</span>Back</a>
+                        <a href="#"><span>A</span>Next</a>
+                    </div>
+                    <div class="volume-count">
+                        <h3>64</h3>
+                    </div>
+                    <div class="used-coins">
+                        <div class="coin-icon">
+                            <img src="./assets/images/count-coin.svg" alt="coin icon">
+                        </div>
+                        <p>Used Coins <span>64</span></p>
+                    </div>
+                </div>
+                <div class="coin-volume-body">
+                    <h4>0</h4>
+                    <div class="volume">
+                        <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- coin-volume section end  -->
+
+    <!-- footer section start -->
+    <footer class="footer">
+        <div class="container">
+            <div class="inner">
+                <div class="footer-top">
+                    <h2 aria-label="Thanks for Watching">
+                        <span class="foot-line">
+                            <span class="foot-word"><span class="foot-char">T</span><span class="foot-char">h</span><span class="foot-char">a</span><span class="foot-char">n</span><span class="foot-char foot-k">k</span><span class="foot-char">s</span></span>
+                            <span class="foot-word"><span class="foot-char">f</span><span class="foot-char">o</span><span class="foot-char">r</span></span>
+                        </span>
+                        <span class="foot-line foot-watching">
+                            <span class="foot-word"><span class="foot-char">W</span><span class="foot-char">a</span><span class="foot-char">t</span><span class="foot-char">c</span><span class="foot-char">h</span><span class="foot-char">i</span><span class="foot-char">n</span><span class="foot-char">g</span></span>
+                        </span>
+                    </h2>
+                </div>
+                <div class="footer-bottom">
+                    <hr>
+                    <div class="content">
+                        <p>©2023 CoinForge. All rights reserved</p>
+                        <div class="right-cta">
+                            <a href="#">Privacy Policy</a>
+                            <a href="#">Terms & Conditions </a>
+                            <a href="#">Cookies Policy</a>
+                            <a href="#">Map</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- footer section end -->
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="./assets/js/animations.js"></script>
+    <script src="./assets/js/hero-ui.js"></script>
+    <script src="./assets/js/favaroute-ui.js"></script>
+</body>
+
+</html>
